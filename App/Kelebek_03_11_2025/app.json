@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "kelebek",
+    "slug": "kelebek",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.isla9560.kelebek"
+    }
+  }
+}
